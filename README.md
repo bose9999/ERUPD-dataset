@@ -13,7 +13,7 @@ This dataset addresses the resource gap for Roman Urdu by combining:
 
 -  **Synthetic data** generated via prompt engineering using LLMs like GPT-3.5 and Claude.
 -  **Translated captions** from the [Multi30k](https://github.com/multi30k/dataset) dataset (at least 27,693 pairs in this release).
--  **Conversational data** from WhatsApp group chats.
+-  **Conversational data** from WhatsApp group chats among the three authors, with each Roman Urdu message typed in English as well.
 -  **Manual human refinement** for phonetic consistency, gender handling, and synonym diversity.
 
 ### Suitable For:
