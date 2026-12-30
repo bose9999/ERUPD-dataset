@@ -1,19 +1,55 @@
-Creative Commons Attribution 4.0 International Public License (CC BY 4.0)
+ERUPD: English to Roman Urdu Parallel Dataset
+Licence note
 
-By exercising the Licensed Rights (defined below), You accept and agree to be bound by the terms and conditions of this Creative Commons Attribution 4.0 International Public License ("Public License").
+1. DATASET
 
-You are free to:
-- Share — copy and redistribute the material in any medium or format
-- Adapt — remix, transform, and build upon the material for any purpose, even commercially.
+ERUPD_dataset.json is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence
+(CC BY-NC-SA 4.0).
 
-Under the following terms:
-- Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+  Summary:    https://creativecommons.org/licenses/by-nc-sa/4.0/
+  Full terms: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+In short, and without replacing the full terms, you may share and adapt the
+dataset if you:
+  - give credit, link to the licence, and say if you made changes;
+  - do not use it for commercial purposes; and
+  - share any adapted version under the same licence.
 
-Notices:
-- You do not have to comply with the license for elements of the material in the public domain or where your use is permitted by an applicable exception or limitation.
-- No warranties are given. The license may not give you all of the permissions necessary for your intended use. For example, other rights such as publicity, privacy, or moral rights may limit how you use the material.
+2. WHY THIS LICENCE
 
-Full license text available at:
-https://creativecommons.org/licenses/by/4.0/legalcode
+At least 27,693 of the 65,132 pairs are Roman Urdu translations of English
+captions from Multi30k, which is distributed under CC BY-NC-SA 4.0. That
+licence requires adaptations to be shared under the same terms. Because the
+rows are not labelled by source, the same licence is applied to the whole file.
+
+3. CREDIT FOR SOURCE MATERIAL
+
+Multi30k
+  Desmond Elliott, Stella Frank, Khalil Sima'an and Lucia Specia (2016).
+  "Multi30K: Multilingual English-German Image Descriptions."
+  Proceedings of the 5th Workshop on Vision and Language, pp. 70-74.
+  https://github.com/multi30k/dataset
+  Changes made: English captions were translated into Roman Urdu, and some
+  were edited.
+
+Multi30k is partly derived from Flickr30k, which is provided to researchers
+and educators for non-commercial research and/or educational purposes. No
+images are included in this repository.
+
+4. NOTEBOOKS AND DOCUMENTATION
+
+The code in translation_models/ and this repository's documentation remain
+available under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Dataset sentences printed inside the notebooks are covered by section 1.
+
+5. EARLIER COPIES
+
+Earlier copies of this repository were marked CC BY 4.0. That marking was a
+mistake for the material derived from Multi30k: the authors could not grant
+those broader permissions for it. Please apply section 1 to that material in
+any copy you hold.
+
+6. NO WARRANTY
+
+The dataset is provided as is, without warranties of any kind.
